@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contato — ElevateToward</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="prefetch" href="simulacao.html">
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+        <div class="brand">
+            <div class="logo">ElevateToward</div>
+            <small class="tag">Parceria OTIS · Instalação inteligente</small>
+        </div>
+
+        <button id="navToggle" class="nav-toggle" aria-label="Abrir menu">☰</button>
+
+        <nav class="main-nav" id="mainNav">
+            <ul>
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="about.html">Sobre Nós</a></li>
+                <li><a href="contact.html">Contato</a></li>
+                <li><a href="simulacao.html">Simulação</a></li>
+            </ul>
+        </nav>
+    </div>
+
+<main class="container">
+    <section class="contact-section">
+        <div class="contact-card card">
+            <h1>Fale com a gente</h1>
+            <p>Envie dúvidas, pedidos de demonstração ou feedback.</p>
+
+            <form id="contactForm" class="contact-form" aria-label="Formulário de contato">
+                <label>
+                    <span>Nome</span>
+                    <input type="text" name="nome" required>
+                </label>
+
+                <label>
+                    <span>E-mail</span>
+                    <input type="email" name="email" required>
+                </label>
+
+                <label>
+                    <span>Mensagem</span>
+                    <textarea name="mensagem" rows="5" required></textarea>
+                </label>
+
+                <div class="form-actions">
+                    <button class="btn primary" type="submit">Enviar</button>
+                    <button class="btn outline" type="reset">Limpar</button>
+                </div>
+
+                <div id="formNotice" class="form-notice" role="status" aria-live="polite"></div>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div>
+            <strong>ElevateToward</strong>
+            <p>Parceria OTIS · Qualidade · Transparência · Sustentabilidade</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">Sobre</a>
+            <a href="contact.html">Contato</a>
+            <a href="simulacao.html">Simulação</a>
+        </div>
+    </div>
+    <div class="footer-bottom">&copy; 2025 ElevateToward. Todos os direitos reservados.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

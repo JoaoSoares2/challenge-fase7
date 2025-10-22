@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simulação — ElevateToward</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="prefetch" href="simulacao.html">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <div class="logo">ElevateToward</div>
+      <small class="tag">Simulações · KPIs</small>
+    </div>
+    <button id="navToggle" class="nav-toggle" aria-label="Abrir menu">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="about.html">Sobre Nós</a></li>
+        <li><a href="contact.html">Contato</a></li>
+        <li><a href="simulacao.html" class="active">Simulação</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="sim-dashboard" style="padding:36px 0;">
+    <div class="grid" style="display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start;">
+      <div class="panel card">
+        <header style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+          <h2 style="margin:0">Instalações</h2>
+          <select id="projectSelect" style="padding:8px;border-radius:8px"></select>
+        </header>
+
+        <div id="projectInfo"></div>
+
+        <hr style="margin:18px 0;border:none;border-top:1px solid rgba(255,255,255,0.04)">
+
+        <div>
+          <h3 style="margin:0 0 8px 0">Sugestões automáticas</h3>
+          <ul id="suggestions" style="color:var(--muted);margin-top:8px"></ul>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card" style="margin-bottom:16px;">
+          <h3>KPIs</h3>
+          <div id="kpiGrid" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px"></div>
+        </div>
+
+        <div class="card">
+          <h3>Resumo</h3>
+          <p id="summary" style="color:var(--muted);margin-top:8px">Selecione uma instalação para ver o resumo.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div>
+            <strong>ElevateToward</strong>
+            <p>Parceria OTIS · Qualidade · Transparência · Sustentabilidade</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">Sobre</a>
+            <a href="contact.html">Contato</a>
+            <a href="simulacao.html">Simulação</a>
+        </div>
+    </div>
+    <div class="footer-bottom">&copy; 2025 ElevateToward. Todos os direitos reservados.</div>
+</footer>
+
+<script src="js/simulacao.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
